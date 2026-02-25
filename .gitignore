@@ -1,0 +1,8 @@
+build/
+output/
+.vscode/settings.json
+tests/IO/*
+!tests/IO/*output*
+!tests/IO/*input*
+.DS_Store
+tempCodeRunnerFile.py
